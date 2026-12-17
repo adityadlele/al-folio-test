@@ -1,10 +1,10 @@
 ---
 layout: page
-title: Plastic recycling
+title: Plastic Recycling
 description: Simulation studies of the mechanisms behind pulsed thermal depolymerization of commodity plastics.
 img:
 importance: 1
-category: Plastic recycling
+category: Plastic Recycling
 ---
 
 Recent experimental work has shown that pulsed, electrified "spatiotemporal heating" of a porous carbon bed can rapidly depolymerize commodity plastics such as polypropylene and PET back into their constituent monomers — reaching peak temperatures of roughly 600°C for as little as 0.11 seconds before cooling, and recovering monomer yields of around 36% (polypropylene) and 43% (PET) ([Nature, 2023](https://www.nature.com/articles/s41586-023-05845-8)).

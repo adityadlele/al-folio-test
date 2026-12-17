@@ -1,10 +1,10 @@
 ---
 layout: page
-title: Defect engineering of thermal conductivity in Si and Ge
+title: Defect Engineering of Thermal Conductivity in Si and Ge
 description: Molecular dynamics study of how point and extended defects scatter phonons and suppress thermal conductivity in crystalline Si and Ge.
 img:
 importance: 1
-category: Material properties
+category: Material Properties
 ---
 
 Defect engineering offers a powerful route for tuning lattice thermal conductivity, yet a systematic comparison of the relative impact of distinct point defects and their extended counterparts has remained underexplored. Using equilibrium molecular dynamics simulations, we quantify how vacancy, interstitial, substitutional, and void (extended) defects affect lattice thermal conductivity in crystalline Si and Ge.

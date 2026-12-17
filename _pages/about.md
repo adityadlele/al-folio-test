@@ -1,6 +1,6 @@
 ---
 layout: about
-title: about
+title: About
 permalink: /
 subtitle:
 
@@ -28,4 +28,4 @@ latest_posts:
 
 <p style="font-size: 1.15rem; line-height: 1.7;">We are not accepting new students at this time.</p>
 
-<a href="{{ '/people/' | relative_url }}">Meet the team →</a>
+<a href="{{ '/people/' | relative_url }}">Meet the Team →</a>

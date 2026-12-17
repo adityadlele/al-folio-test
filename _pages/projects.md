@@ -1,11 +1,11 @@
 ---
 layout: page
-title: projects
+title: Projects
 permalink: /projects/
 description: Some representative project descriptions
 nav: true
 nav_order: 3
-display_categories: ["Material properties", "Plastic recycling"]
+display_categories: ["Material Properties", "Plastic Recycling"]
 horizontal: false
 ---
 

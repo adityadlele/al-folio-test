@@ -1,7 +1,7 @@
 ---
 layout: profiles
 permalink: /people/
-title: people
+title: People
 description: Meet the members of the Multi-scale Simulations research group at Rowan University.
 nav: true
 nav_order: 7
